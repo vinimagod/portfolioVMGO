@@ -1,0 +1,56 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons class="header-buttons">
+      <!--* ===== LOGO ===== *-->
+      <div class="logo">
+        <a routerLink="/home">
+          <ion-title> VMGO </ion-title>
+        </a>
+      </div>
+      <!--* ===== LOGO ===== *-->
+
+      <!--* ===== NAVIGATION BUTTONS ===== *-->
+      <div class="nav-buttons">
+        <ion-button (click)="scrollToSection('homeSection')">
+          início
+        </ion-button>
+        <ion-button (click)="scrollToSection('techSection')">
+          Tecnologias
+        </ion-button>
+        <ion-button (click)="scrollToSection('experiencesSection')">
+          Experiências
+        </ion-button>
+        <ion-button (click)="scrollToSection('projectsSection')">
+          Projetos
+        </ion-button>
+        <ion-button (click)="scrollToSection('contactSection')"> 
+          contato
+        </ion-button>
+      </div>
+      <!--* ===== NAVIGATION BUTTONS ===== *-->
+
+      <!--* ===== SOCIAL BUTTONS ===== *-->
+      <div class="social-buttons">
+        <ion-button class="github-button">
+          <a href="https://github.com/vinimagod" target="_blank">
+            <ion-icon name="logo-github" slot="icon-only"></ion-icon>
+          </a>
+        </ion-button>
+        <ion-button class="linkedin-button">
+          <a
+            href="https://www.linkedin.com/in/vinicius-m-godinho-b4155623a/"
+            target="_blank"
+          >
+            <ion-icon name="logo-linkedin" slot="icon-only"></ion-icon>
+          </a>
+        </ion-button>
+        <ion-button class="instagram-button">
+          <a href="https://www.instagram.com/vinimagod/" target="_blank">
+            <ion-icon name="logo-instagram" slot="icon-only"></ion-icon>
+          </a>
+        </ion-button>
+      </div>
+      <!--* ===== SOCIAL BUTTONS ===== *-->
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>

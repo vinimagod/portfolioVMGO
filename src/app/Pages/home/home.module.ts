@@ -1,17 +1,20 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonicModule } from '@ionic/angular';
 import { FormsModule } from '@angular/forms';
+import { IonicModule } from '@ionic/angular';
+
 import { HomePage } from './home.page';
-
+import { FooterComponent } from 'src/app/Components/footer/footer.component';
+import { ProjectCardComponent } from 'src/app/Components/project-card/project-card.component';
 import { HomePageRoutingModule } from './home-routing.module';
-
 
 @NgModule({
   imports: [
     CommonModule,
     FormsModule,
     IonicModule,
+    FooterComponent,
+    ProjectCardComponent,
     HomePageRoutingModule
   ],
   declarations: [HomePage]
