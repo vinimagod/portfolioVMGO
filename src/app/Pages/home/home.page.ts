@@ -1,6 +1,8 @@
 import { AfterViewInit, Component, ElementRef, OnInit, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { AnimationController } from '@ionic/angular';
 import { ScrollService } from 'src/app/Services/scroll.service';
+import { NavigationService } from 'src/app/Services/navigation.service';
+
 
 @Component({
   selector: 'app-home',
@@ -20,10 +22,12 @@ export class HomePage implements OnInit, AfterViewInit {
   @ViewChild('contactSection') contactSection!: ElementRef;
 
   private sectionsMap: { [key: string]: ElementRef } = {};
+  private observer!: IntersectionObserver;
 
   constructor(
     private animationCtrl: AnimationController,
-    private scrollService: ScrollService
+    private scrollService: ScrollService,
+    private navigationService: NavigationService
   ) { }
 
 
@@ -71,7 +75,7 @@ export class HomePage implements OnInit, AfterViewInit {
       experiencesSection: this.experiencesSection,
       contactSection: this.contactSection,
     };
-
+    this.setupIntersectionObserver();
   }
 
   scrollToSection(sectionId: string) {
@@ -82,6 +86,28 @@ export class HomePage implements OnInit, AfterViewInit {
   }
 
 
+  private setupIntersectionObserver() {
+    const options = { root: null, threshold: 0.5 };
+
+    this.observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const sectionId = Object.keys(this.sectionsMap).find(
+            key => this.sectionsMap[key].nativeElement === entry.target
+          );
+          if (sectionId) {
+            // AQUI ESTÁ A MUDANÇA PRINCIPAL:
+            // Em vez de manipular o DOM, notificamos o serviço.
+            this.navigationService.setActiveSection(sectionId);
+          }
+        }
+      });
+    }, options);
+
+    Object.values(this.sectionsMap).forEach(section => {
+      this.observer.observe(section.nativeElement);
+    });
+  }
 
   //* ===== Rotacionar imagem ao rolar a página ===== *//
   onScroll(event: any) {
@@ -175,13 +201,6 @@ export class HomePage implements OnInit, AfterViewInit {
       technologies: ['Node.js', 'Discord.js', 'JavaScript'],
       repoLink: 'https://github.com/vinimagod/promoDucklingBot'
     },
-    {
-      image: 'assets/images/project-images/ducklingBot.jpeg',
-      title: 'Duckling Bot',
-      description: 'Um bot multifuncional para servidores Discord, oferecendo moderação, jogos, e integração com APIs externas.',
-      technologies: ['Node.js', 'Discord.js', 'MongoDB', 'APIs REST'],
-      repoLink: 'https://github.com/vinimagod/promoDucklingBot'
-    }
   ];
   //* ===== Dados dos cards dos projetos ===== *//
 }

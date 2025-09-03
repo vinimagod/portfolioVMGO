@@ -1,9 +1,11 @@
 import { CommonModule } from '@angular/common';
-import { Component, OnInit,} from '@angular/core';
+import { Component, OnDestroy, OnInit, } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { RouterModule } from '@angular/router';
 import { IonicModule } from '@ionic/angular';
 import { ScrollService } from 'src/app/Services/scroll.service';
+import { NavigationService } from 'src/app/Services/navigation.service';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-header',
@@ -11,13 +13,30 @@ import { ScrollService } from 'src/app/Services/scroll.service';
   styleUrls: ['./header.component.scss'],
   imports: [RouterModule, IonicModule, CommonModule, FormsModule]
 })
-export class HeaderComponent implements OnInit {
-  constructor(private scrollService:ScrollService) { }
-  ngOnInit() { }
+export class HeaderComponent implements OnInit, OnDestroy {
+
+  activeSectionId: string = 'homeSection';
+  private subscription: Subscription = new Subscription();
+
+  constructor(
+    private scrollService: ScrollService,
+    private navigationService: NavigationService
+  ) { }
 
 
-  scrollToSection(sectionId: string){
+  ngOnInit() {
+    this.subscription = this.navigationService.activeSection$.subscribe(sectionId => {
+      this.activeSectionId = sectionId;
+    });
+  }
+
+
+  scrollToSection(sectionId: string) {
     this.scrollService.requestScroll(sectionId);
   }
 
+
+  ngOnDestroy() {
+    this.subscription.unsubscribe();
+  }
 }

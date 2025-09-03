@@ -20,14 +20,18 @@ ion-header a {
 }
 
 .header-buttons .nav-buttons ion-button:hover,
-.logo a:hover {
+.logo ion-button:hover {
   color: var(--ion-color-tertiary);
   transition: ease 250ms;
 }
 
+.logo ion-button{
+  font-size: 1.2rem;
+}
+
+
 ion-button.active {
-  color: var(--ion-color-tertiary);
-  text-decoration: underline;
+  --color: var(--ion-color-tertiary);
   font-weight: bold;
 }
 

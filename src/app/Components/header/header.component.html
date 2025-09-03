@@ -3,27 +3,27 @@
     <ion-buttons class="header-buttons">
       <!--* ===== LOGO ===== *-->
       <div class="logo">
-        <a routerLink="/home">
-          <ion-title> VMGO </ion-title>
-        </a>
+        <ion-title >
+          <ion-button (click)="scrollToSection('homeSection')"> VMGO </ion-button>
+        </ion-title>
       </div>
       <!--* ===== LOGO ===== *-->
 
       <!--* ===== NAVIGATION BUTTONS ===== *-->
       <div class="nav-buttons">
-        <ion-button (click)="scrollToSection('homeSection')">
+        <ion-button  [ngClass]="{'active': activeSectionId === 'homeSection'}" (click)="scrollToSection('homeSection')">
           início
         </ion-button>
-        <ion-button (click)="scrollToSection('techSection')">
+        <ion-button  [ngClass]="{'active': activeSectionId === 'techSection'}" (click)="scrollToSection('techSection')">
           Tecnologias
         </ion-button>
-        <ion-button (click)="scrollToSection('experiencesSection')">
+        <ion-button  [ngClass]="{'active': activeSectionId === 'experiencesSection'}" (click)="scrollToSection('experiencesSection')">
           Experiências
         </ion-button>
-        <ion-button (click)="scrollToSection('projectsSection')">
+        <ion-button  [ngClass]="{'active': activeSectionId === 'projectsSection'}" (click)="scrollToSection('projectsSection')">
           Projetos
         </ion-button>
-        <ion-button (click)="scrollToSection('contactSection')"> 
+        <ion-button  [ngClass]="{'active': activeSectionId === 'contactSection'}" (click)="scrollToSection('contactSection')"> 
           contato
         </ion-button>
       </div>
