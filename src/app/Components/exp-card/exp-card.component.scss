@@ -1,0 +1,35 @@
+ion-card{
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-direction: row;
+}
+
+ion-card-content{
+  padding-top: 0;
+
+  .company{
+    font-size: 1.1rem;
+  }
+
+  .period{
+    color: rgba(240, 240, 240, 0.5);
+  }
+}
+
+ion-card-title{
+  font-weight: bold;
+  color: var(--ion-color-primary-contrast);
+}
+
+.img-wrapper{
+  width: 10%;
+  min-width: 10%;
+  height: 100%;
+}
+
+img{
+  width: 100%;
+  height: 100%;
+}

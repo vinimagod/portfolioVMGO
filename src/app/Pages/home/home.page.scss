@@ -86,3 +86,68 @@ p{
 }
 
 //* ===== TECNOLOGIAS ===== *//
+
+//* ===== EXPERIÊNCIAS ===== *//
+.exp-wrapper{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+
+  h3{
+    text-align: center;
+  }
+}
+
+
+.job-exps{
+  width: 45%;
+}
+
+
+.school-exps{
+  width: 45%;
+}
+
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+//? ~~~~~ LINHA VERTICAL ~~~~~ ?//
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  width: 4px;
+  background-color: var(--ion-color-secondary);
+  border-radius: 2px;
+}
+
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+  padding-left: 60px;
+}
+
+
+//? ~~~~~ CÍRCULO EM CADA ITEM ~~~~~ ?//
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  top: 20px; /* Alinhamento vertical do círculo*/
+  left: 20px; /* posição da linha vertical*/
+  width: 20px;
+  height: 20px;
+  background-color: var(--ion-color-primary);
+  border: 4px solid var(--ion-color-secondary);
+  border-radius: 50%; 
+  transform: translateX(-50%); 
+  z-index: 1;
+}
+//* ===== EXPERIÊNCIAS ===== *//

@@ -29,7 +29,8 @@
   <!--* ===== INTRODUÇÃO ===== *-->
 
   <!--* ===== TECNOLOGIAS ===== *-->
-  <div #techSection></div> <!--Gambiarra -->
+  <div #techSection></div>
+  <!--Gambiarra -->
   <section #fadeEl class="tech-section">
     <h2>Tecnologias</h2>
     <ul class="tech-list">
@@ -150,11 +151,61 @@
     </ul>
   </section>
   <!--* ===== TECNOLOGIAS ===== *-->
+  <!--* ===== EXPERIÊNCIAS ===== *-->
+  <div #experiencesSection></div>
+  <!-- gambiarra -->
+  <section #fadeEl class="experience-section">
+    <h2>Experiências</h2>
 
+    <div class="exp-wrapper">
+      <!--? ~~~~~ SERVIÇOS ~~~~~ ?-->
+      <div class="job-exps">
+        <h3>Serviços</h3>
+        <div class="timeline">
+          @for(experience of jobExperiences; track $index){
+          <div class="timeline-item">
+            <app-exp-card
+              [image]="experience.image"
+              [title]="experience.title"
+              [company]="experience.company"
+              [period]="experience.period"
+              [description]="experience.description"
+            >
+            </app-exp-card>
+          </div>
+          }
+        </div>
+      </div>
+      <!--? ~~~~~ SERVIÇOS ~~~~~ ?-->
+      <!--? ~~~~~ ESCOLARIDADE ~~~~~ ?-->
+      <div class="school-exps">
+        <h3>Escolaridade</h3>
+        <div class="timeline">
+          @for(experience of schoolExperiences; track $index){
+          <div class="timeline-item">
+            <app-exp-card
+              [image]="experience.image"
+              [title]="experience.title"
+              [company]="experience.company"
+              [period]="experience.period"
+              [description]="experience.description"
+            >
+            </app-exp-card>
+          </div>
+          }
+        </div>
+      </div>
+      <!--? ~~~~~ ESCOLARIDADE ~~~~~ ?-->
+    </div>
+
+    ">
+  </section>
+  <!--* ===== EXPERIÊNCIAS ===== *-->
 
   <!--* ===== PROJETOS ===== *-->
-  <div #projectsSection></div> <!-- gambiarra -->
-  <section #fadeEl class="project-section" >
+  <div #projectsSection></div>
+  <!-- gambiarra -->
+  <section #fadeEl class="project-section">
     <h2>Projetos</h2>
     <ion-grid>
       <ion-row>
@@ -175,5 +226,7 @@
   </section>
   <!--* ===== PROJETOS ===== *-->
 
+  <!--* ===== FOOTER ===== *-->
   <app-footer></app-footer>
+  <!--* ===== FOOTER ===== *-->
 </ion-content>

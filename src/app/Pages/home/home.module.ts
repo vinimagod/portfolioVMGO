@@ -6,6 +6,7 @@ import { IonicModule } from '@ionic/angular';
 import { HomePage } from './home.page';
 import { FooterComponent } from 'src/app/Components/footer/footer.component';
 import { ProjectCardComponent } from 'src/app/Components/project-card/project-card.component';
+import{ExpCardComponent} from 'src/app/Components/exp-card/exp-card.component'
 import { HomePageRoutingModule } from './home-routing.module';
 
 @NgModule({
@@ -15,6 +16,7 @@ import { HomePageRoutingModule } from './home-routing.module';
     IonicModule,
     FooterComponent,
     ProjectCardComponent,
+    ExpCardComponent,
     HomePageRoutingModule
   ],
   declarations: [HomePage]
