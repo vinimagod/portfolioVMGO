@@ -126,28 +126,28 @@ export class HomePage implements OnInit, AfterViewInit {
   //? ~~~~~ Experiencias de trabalho ~~~~~ ?//
   jobExperiences = [
     {
-      image: 'https://media.licdn.com/dms/image/v2/D4D0BAQHtN8HYxLRFTA/company-logo_100_100/B4DZkKyHLwHYAU-/0/1756822533358/gnoq_logo?e=1759968000&v=beta&t=tohRG2sf-jO-l56tmDHyaPG9N9BGDVFK_YzZ6FmUp9A',
+      image: '../../assets/images/experiences-images/gnoq_logo.jpg',
       title: 'Desenvolvedor',
       company: 'GNOQ - Global Node of Quantum',
       period: 'Jan. 2024 - Presente',
       description: 'Desenvolvimento Fullstack Web',
     },
     {
-      image: 'https://media.licdn.com/dms/image/v2/C4D0BAQGjrrYpq-wXCA/company-logo_100_100/company-logo_100_100/0/1652206042803/alphainfo_tecnologia_logo?e=1759968000&v=beta&t=81eInCV-iJI38zYoFzdtpYWMeD4YYAu2az60UB6SieM',
+      image: '../../assets/images/experiences-images/alphainfo_logo.jpg',
       title: 'Suporte Técnico',
       company: 'AlphaInfo Tecnologia',
       period: 'Ago. 2023 - Dez. 2024',
       description: 'Atendimento e suporte ao Cliente, Implantação de Sistema ERP, Treinamento de utilização da ferramenta, Teste e Análise de Banco de dados para identificação e resolução de problemas relacionados ao software',
     },
     {
-      image: 'https://media.licdn.com/dms/image/v2/C4D0BAQGjrrYpq-wXCA/company-logo_100_100/company-logo_100_100/0/1652206042803/alphainfo_tecnologia_logo?e=1759968000&v=beta&t=81eInCV-iJI38zYoFzdtpYWMeD4YYAu2az60UB6SieM',
+      image: '../../assets/images/experiences-images/alphainfo_logo.jpg',
       title: 'Estágiario de Suporte Técnico',
       company: 'AlphaInfo Tecnologia',
       period: 'Mar. 2023 - Ago. 2023',
       description: 'Atendimento e suporte ao Cliente',
     },
     {
-      image: 'https://media.licdn.com/dms/image/v2/C4D03AQGPZiPr5jxcHA/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1623692750790?e=1759968000&v=beta&t=MOpDkymikFemxLSyY5ULLPQi13ShAXMsC3K3phRqKaE',
+      image: '../../assets/images/experiences-images/PSA_logo.jpg',
       title: 'Auxiliar Administrativo',
       company: 'Apeiron Automação Comércio e Indústria LTDA',
       period: 'Dez. 2021 - Jun. 2022',
@@ -160,22 +160,22 @@ export class HomePage implements OnInit, AfterViewInit {
   schoolExperiences = [
     //* UNA
     {
-      image: 'https://media.licdn.com/dms/image/v2/C4D0BAQFx2XuglwyZEw/company-logo_200_200/company-logo_200_200/0/1633350538567?e=1759968000&v=beta&t=zKlK-6adoWeFchHEnnnE75AqFV-YVTtCYp9wnlq0P3Q',
+      image: '../../assets/images/experiences-images/una_logo.jpg',
       title: 'Bacharelado em Ciência da Computação',
       company: 'Centro Universitário Una',
       period: 'Jan. 2022 - Dez. 2025',
-      description: 'Em andamento.',
+      description: 'Concluído',
     },
     //* SENAI
     {
-      image: 'https://media.licdn.com/dms/image/v2/D4D0BAQEXQZMYuhyf3A/company-logo_200_200/B4DZfF0q9fGkAM-/0/1751370608886/senaisp_logo?e=1759968000&v=beta&t=2Td49rKEg_GLIWfAow62QBDqc0nQiqIS8KxywUg23Rc',
+      image: '../../assets/images/experiences-images/senai_logo.jpg',
       title: 'Técnico em Eletrotécnica',
       company: 'Serviço Nacional de Aprendizagem Nacional (SENAI) ACR',
       period: 'Abr. 2019 - Dez. 2021',
       description: 'Concluído.',
     },
     {
-      image: 'https://media.licdn.com/dms/image/v2/D4D0BAQE8YCeuxxfCNQ/company-logo_100_100/B4DZfF02bdGYAQ-/0/1751370655848/sesisp_logo?e=1759968000&v=beta&t=Sg_GXrIvcGR2f0OmLyywqPol5HFDUqSoD5JxXTQO-QE',
+      image: '../../assets/images/experiences-images/sesi_logo.jpg',
       title: 'Ensino Médio',
       company: 'SESI Alvimar Carneiro de Rezende',
       period: 'Fev. 2019 - Dez. 2021',
